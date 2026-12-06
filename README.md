@@ -4,6 +4,8 @@ Skill para ChatGPT, Work e Codex que transforma uma oportunidade de negócio dig
 
 ## Comece por aqui
 
+**Garimpe um assunto** se você quer pesquisar um tema, descobrir oportunidades, encontrar ângulos de conteúdo ou embasar copy. Quando a finalidade estiver ambígua, o Work começa por ela e faz no máximo duas perguntas iniciais. Se já houver contexto suficiente, começa a pesquisa.
+
 **Me guie** se você quer encontrar uma ideia, avaliar uma ideia inicial ou ver um exemplo. Você pode dizer “ainda não sei”. O primeiro resultado é uma ideia em uma frase, a principal dúvida e uma ação de até 20 minutos.
 
 **Organize o que eu já tenho** se você já tem notas, links, transcrições ou planilhas. A skill devolve fichas por ideia, preserva a origem das informações e sugere um teste quando houver base.
@@ -39,12 +41,19 @@ O aviso de copyright e os termos MIT do pacote original estão preservados em [R
 
 > Use o Faceless Growth Lab no modo SPRINT. Quero testar um kit de orçamento para pequenas empresas de limpeza nos EUA. Proponha um teste privado de US$0, com critérios de decisão definidos antes da coleta. Escreva o convite e a oferta em inglês. Use dados demonstrativos para os exemplos.
 
+**Exemplo para decidir entre app e e-book**
+
+> Use GARIMPAR. Já estou pesquisando [assunto] e quero decidir se vale criar um app, um e-book ou testar antes em outro formato. Leia primeiro [arquivos ou links]. Meu público é [público] em [mercado], com orçamento [valor]. Separe o que as fontes confirmam do que ainda é hipótese. Compare os formatos e proponha o menor teste privado que pode mudar a decisão. Pergunte apenas o que for decisivo.
+
+[Como GARIMPAR funciona](garimpar.md) · [Cenários de verificação](avaliacao-garimpar.md)
+
 ## Fluxos e entregas
 
 | Fluxo | Entrada | Passos | Entrega |
 |---|---|---|---|
 | **COMEÇAR** | Pedido vago, ideia inicial ou pedido de exemplo | Fazer uma pergunta por vez e dar um exemplo quando pedido | Uma ideia, uma dúvida e uma ação de até 20 minutos |
 | **ORGANIZAR IDEIAS** | Notas, links, áudio disponível, planilhas ou registros | Agrupar, identificar fontes e avaliar evidência e cobertura | Fichas por ideia e, quando couber, um sprint sugerido |
+| **GARIMPAR** | Assunto, link, pergunta ou pesquisa existente | Esclarecer a finalidade quando faltar, buscar evidência e aplicar o recorte | Síntese, oportunidade, ângulos de conteúdo, copy ou comparação de produto |
 | **DIAGNÓSTICO** | Meta, fase, canal, tentativas e dados | Localizar o gargalo, formular uma explicação concorrente, escolher a evidência que falta | Prioridades e o próximo teste |
 | **OFERTA** | Público, dor, alternativa, entrega, preço e provas | Avaliar resultado, confiança, tempo e esforço, ligar objeções às entregas, verificar alegações e margem | Oferta, headline, CTA, termos e hipótese a testar |
 | **PROSPECÇÃO** | Segmento, canal, relação, objetivo e tentativas | Diagnosticar baixa entrega ou resposta, escolher abordagem pertinente, definir CTA e parada | Rascunho no idioma do público e métrica com denominador |
@@ -65,6 +74,7 @@ O aviso de copyright e os termos MIT do pacote original estão preservados em [R
 |---|---|
 | [SKILL.md](SKILL.md) | Gatilhos, seleção de fluxo e instrução principal |
 | [entrada.md](entrada.md) | Roteiros para começar e organizar materiais com fontes |
+| [garimpar.md](garimpar.md) | Busca orientada por objetivo e comparação de produtos, como app ou e-book |
 | [diagnostico.md](diagnostico.md) | Fases operacionais, sintomas e métodos de diagnóstico |
 | [oferta.md](oferta.md) | Equação de valor, objeções, preço, garantias, copy e contribuição |
 | [prospeccao.md](prospeccao.md) | Oito abordagens, rascunhos, canais, cadência e métricas |
