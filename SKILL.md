@@ -1,6 +1,6 @@
 ---
 name: faceless-growth-lab
-description: "Diagnostique o próximo passo de um negócio digital, construa ou audite ofertas Grand Slam, escreva prospecção e monte sprints de validação para o Faceless Ideas Lab. Use para oferta, preço, garantia, gargalo de crescimento, lead magnet, parceria, DM, cold email, funil ou monetização faceless."
+description: "Ajude quem não sabe por onde começar e organize ideias, áudios, notas e arquivos em oportunidades faceless. Use também para diagnóstico, oferta Grand Slam, preço, prospecção, sprint de validação, revisão e monetização de negócios digitais."
 ---
 
 # Faceless Growth Lab
@@ -9,13 +9,15 @@ description: "Diagnostique o próximo passo de um negócio digital, construa ou 
 
 | Pedido | Fluxo | Referência |
 |---|---|---|
-| Ideia, canal, estágio, gargalo ou próximo passo | DIAGNÓSTICO | [Diagnóstico](diagnostico.md) |
+| Pedido vago, sem ideia definida, exemplo ou ajuda para começar | COMEÇAR | [Entrada](entrada.md) |
+| Ideias, anotações, transcrições, links ou planilhas para organizar | ORGANIZAR IDEIAS | [Entrada](entrada.md) e [Registro](registro.md) |
+| Ideia definida, canal, estágio, gargalo ou próximo passo | DIAGNÓSTICO | [Diagnóstico](diagnostico.md) |
 | Construir, comparar ou auditar promessa, preço ou garantia | OFERTA | [Oferta](oferta.md) |
 | Obter respostas, montar sequência ou diagnosticar prospecção | PROSPECÇÃO | [Prospecção](prospeccao.md) |
 | Validar demanda, oferta e canal em conjunto | SPRINT | Leia as três e [Registro](registro.md) |
 | Medir resultado, atualizar decisão ou preparar transferência | REVISÃO | [Registro](registro.md) e a referência do gargalo |
 
-Aceite os nomes dos fluxos e pedidos em linguagem natural. Use o fluxo mais específico e combine módulos somente quando o resultado depender deles. Leia [Registro](registro.md) quando houver experimento, decisão de portfólio ou retomada de trabalho.
+Aceite os nomes dos fluxos e pedidos em linguagem natural. Quando houver um pedido explícito, vá direto ao fluxo solicitado. Em entradas ambíguas, ofereça “Me guie” ou “Organize o que eu já tenho”. Use o material e a decisão atual para escolher o fluxo. Combine módulos quando o resultado depender deles. Leia [Registro](registro.md) quando houver experimento, decisão de portfólio ou retomada de trabalho.
 
 ## Use o contexto disponível
 

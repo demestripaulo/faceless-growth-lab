@@ -2,6 +2,18 @@
 
 Skill para ChatGPT, Work e Codex que transforma uma oportunidade de negócio digital faceless em diagnóstico, oferta, prospecção, experimento ou decisão de portfólio. Pode ser usada em português com material comercial no idioma do público.
 
+## Comece por aqui
+
+**Me guie** se você quer encontrar uma ideia, avaliar uma ideia inicial ou ver um exemplo. Você pode dizer “ainda não sei”. O primeiro resultado é uma ideia em uma frase, a principal dúvida e uma ação de até 20 minutos.
+
+**Organize o que eu já tenho** se você já tem notas, links, transcrições ou planilhas. A skill devolve fichas por ideia, preserva a origem das informações e sugere um teste quando houver base.
+
+> Me guie. Nunca usei IA para isso, tenho 20 minutos e quero ver um exemplo primeiro.
+
+> Organize o que eu já tenho. Vou colar minhas notas e uma transcrição. Agrupe duplicatas, mostre a origem de cada informação e sugira o menor teste privado de US$0.
+
+[Histórico de mudanças](CHANGELOG.md) · [Avaliação e casos de teste](avaliacao-entrada.md)
+
 ## Origem e créditos
 
 Paulo Demestri ([@demestripaulo](https://github.com/demestripaulo)) idealizou esta adaptação para o ecossistema ChatGPT, Work e Codex após acessar o repositório original e examinar seus arquivos. O ponto de partida foi o pacote de skills para Claude criado por **Roman Knox**. A adaptação reorganiza o diagnóstico, a oferta e a prospecção em um fluxo de trabalho do Faceless Ideas Lab e acrescenta sprints, scoring e revisão de experimentos. [Repositório original](https://github.com/rediumvex/hormozi-sales-cold-outreach-claude) · [Artigo que apresentou o pacote](https://gabriel-conteudos.vercel.app/c/hormozi)
@@ -14,8 +26,8 @@ O aviso de copyright e os termos MIT do pacote original estão preservados em [R
 
 1. Se a skill já aparecer no seu seletor, selecione **@faceless-growth-lab** no chat.
 2. Se quiser instalar uma cópia em outro workspace e o recurso estiver disponível, baixe o repositório como ZIP pelo botão **Code → Download ZIP**, mantendo `SKILL.md` e os Markdown de referência juntos. No ChatGPT, abra **Plugins → Skills → Add → Upload from your computer** e selecione o arquivo.
-3. Em um chat ou projeto sem instalação de skills, anexe [SKILL.md](SKILL.md) e as quatro referências listadas abaixo. Diga ao ChatGPT para aplicar o fluxo desejado usando esses arquivos. Se houver resultados anteriores, anexe também o último registro do experimento.
-4. Envie um pedido com público, canal, problema, evidência, orçamento e decisão desejada. Use o exemplo de prompt abaixo como ponto de partida. [Skills no ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [Projetos no ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+3. Em um chat ou projeto sem instalação de skills, anexe [SKILL.md](SKILL.md) e as referências listadas abaixo. Diga ao ChatGPT para aplicar o fluxo desejado usando esses arquivos. Se houver resultados anteriores, anexe também o último registro do experimento.
+4. Escolha uma das entradas acima ou peça diretamente um fluxo. Compartilhe as informações que já tiver. [Skills no ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) · [Projetos no ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
 
 ### Codex
 
@@ -31,6 +43,8 @@ O aviso de copyright e os termos MIT do pacote original estão preservados em [R
 
 | Fluxo | Entrada | Passos | Entrega |
 |---|---|---|---|
+| **COMEÇAR** | Pedido vago, ideia inicial ou pedido de exemplo | Fazer uma pergunta por vez e dar um exemplo quando pedido | Uma ideia, uma dúvida e uma ação de até 20 minutos |
+| **ORGANIZAR IDEIAS** | Notas, links, áudio disponível, planilhas ou registros | Agrupar, identificar fontes e avaliar evidência e cobertura | Fichas por ideia e, quando couber, um sprint sugerido |
 | **DIAGNÓSTICO** | Meta, fase, canal, tentativas e dados | Localizar o gargalo, formular uma explicação concorrente, escolher a evidência que falta | Prioridades e o próximo teste |
 | **OFERTA** | Público, dor, alternativa, entrega, preço e provas | Avaliar resultado, confiança, tempo e esforço, ligar objeções às entregas, verificar alegações e margem | Oferta, headline, CTA, termos e hipótese a testar |
 | **PROSPECÇÃO** | Segmento, canal, relação, objetivo e tentativas | Diagnosticar baixa entrega ou resposta, escolher abordagem pertinente, definir CTA e parada | Rascunho no idioma do público e métrica com denominador |
@@ -50,6 +64,7 @@ O aviso de copyright e os termos MIT do pacote original estão preservados em [R
 | Arquivo | Função |
 |---|---|
 | [SKILL.md](SKILL.md) | Gatilhos, seleção de fluxo e instrução principal |
+| [entrada.md](entrada.md) | Roteiros para começar e organizar materiais com fontes |
 | [diagnostico.md](diagnostico.md) | Fases operacionais, sintomas e métodos de diagnóstico |
 | [oferta.md](oferta.md) | Equação de valor, objeções, preço, garantias, copy e contribuição |
 | [prospeccao.md](prospeccao.md) | Oito abordagens, rascunhos, canais, cadência e métricas |
